@@ -1,0 +1,28 @@
+---
+const faqs = [
+  ['Ile kosztuje strona internetowa w SmartWeb AI?', 'Podstawowy pakiet SMART zaczyna się od 3 500 zł netto. SMART WEB od 6 900 zł netto, a SMART WEB AI od 9 900 zł netto. Finalna cena zależy od zakresu.'],
+  ['Czym różni się SMART, SMART WEB i SMART WEB AI?', 'SMART to nowoczesna strona na start. SMART WEB dodaje content, poradnik i SEO. SMART WEB AI łączy stronę, treści, SEO, FAQ i rozwiązania AI.'],
+  ['Czy tworzycie strony tylko dla branży beauty?', 'Nie. Beauty jest mocnym kierunkiem, ale tworzymy strony również dla usług lokalnych, małych firm, ekspertów, gabinetów i firm B2B.'],
+  ['Czy muszę mieć gotowe teksty?', 'Nie. Możemy stworzyć nagłówki, opisy usług, FAQ, teksty sprzedażowe i wpisy poradnikowe albo przeredagować istniejące materiały.'],
+  ['Czy AI oznacza tylko chatbota?', 'Nie. AI oznacza też porządkowanie treści, FAQ, bazę pytań i odpowiedzi oraz strukturę gotową na nowe wyszukiwarki i asystentów AI.'],
+  ['Czy można później rozbudować stronę?', 'Tak. Stronę można rozwijać etapami o kolejne usługi, poradnik, SEO, formularze, grafiki, Google Business Profile i AI.'],
+];
+---
+
+<section class="faq section-pad" id="faq">
+  <div class="container faq-container">
+    <div class="section-heading center">
+      <p class="eyebrow">FAQ</p>
+      <h2>Najczęstsze pytania.</h2>
+    </div>
+
+    <div class="faq-list">
+      {faqs.map(([question, answer]) => (
+        <details>
+          <summary>{question}</summary>
+          <p>{answer}</p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,66 @@
+---
+const pillars = [
+  {
+    title: 'WWW',
+    subtitle: 'Nowoczesne strony',
+    text: 'Szybka, responsywna i indywidualnie zaprojektowana strona internetowa pod firmę, ofertę i cel biznesowy.',
+    points: ['mobile', 'UX', 'wdrożenie'],
+    image: '/images/pillars/www.webp',
+    tone: 'cyan',
+  },
+  {
+    title: 'CONTENT',
+    subtitle: 'Treści, które pracują',
+    text: 'Opisy usług, FAQ, poradnik i teksty sprzedażowe, które pomagają klientowi zrozumieć ofertę i zaufać firmie.',
+    points: ['opisy', 'FAQ', 'poradnik'],
+    image: '/images/pillars/content.webp',
+    tone: 'pink',
+  },
+  {
+    title: 'SEO',
+    subtitle: 'Widoczność w Google',
+    text: 'Struktura strony, frazy lokalne, meta dane, mapa strony i podstawy techniczne przygotowane pod wyszukiwarkę.',
+    points: ['frazy', 'GSC', 'sitemap'],
+    image: '/images/pillars/seo.webp',
+    tone: 'green',
+  },
+  {
+    title: 'AI',
+    subtitle: 'Gotowość na nowe wyszukiwanie',
+    text: 'Treści, FAQ i struktura strony projektowane z myślą o aplikacjach, asystentach AI i nowych sposobach szukania informacji.',
+    points: ['FAQ', 'asystent', 'AI-ready'],
+    image: '/images/pillars/ai.webp',
+    tone: 'violet',
+  },
+];
+---
+
+<section class="pillars section-pad" id="oferta">
+  <div class="container">
+    <div class="section-heading center">
+      <p class="eyebrow">Cztery filary</p>
+      <h2>WWW · CONTENT · SEO · AI</h2>
+      <p>
+        SmartWeb AI łączy cztery obszary, które razem tworzą nowoczesny profil firmy online.
+      </p>
+    </div>
+
+    <div class="pillar-grid">
+      {pillars.map((pillar) => (
+        <article class={`pillar-card ${pillar.tone}`}>
+          <div class="pillar-image">
+            <img src={pillar.image} alt="" loading="lazy" width="800" height="600" />
+          </div>
+          <div class="pillar-content">
+            <span>{pillar.subtitle}</span>
+            <h3>{pillar.title}</h3>
+            <p>{pillar.text}</p>
+            <div class="tag-row">
+              {pillar.points.map((point) => <small>{point}</small>)}
+            </div>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,33 @@
+---
+const steps = [
+  ['01', 'Analiza', 'Sprawdzamy branżę, ofertę, cel strony, konkurencję i zakres projektu.', '1–2 dni'],
+  ['02', 'Projekt', 'Tworzymy układ strony pod markę, użytkownika mobilnego i drogę do kontaktu.', '2–5 dni'],
+  ['03', 'Content', 'Przygotowujemy nagłówki, opisy usług, FAQ, sekcje sprzedażowe i poradnik.', '3–10 dni'],
+  ['04', 'SEO + AI', 'Porządkujemy strukturę pod Google, lokalne frazy, FAQ i nowe sposoby wyszukiwania.', '3–10 dni'],
+  ['05', 'Wdrożenie', 'Uruchamiamy stronę, domenę, formularz, analitykę i podstawowe ustawienia.', '1–3 dni'],
+];
+---
+
+<section class="process section-pad dark-section">
+  <div class="container">
+    <div class="section-heading dark center">
+      <p class="eyebrow">Jak pracujemy?</p>
+      <h2>Szybko, ale bez przypadkowego składania strony.</h2>
+      <p>
+        Realny czas zależy od zakresu, materiałów, treści i akceptacji. Orientacyjnie:
+        SMART 7–14 dni roboczych, SMART WEB 14–30 dni, SMART WEB AI 30–45 dni.
+      </p>
+    </div>
+
+    <div class="process-grid">
+      {steps.map(([nr, title, text, time]) => (
+        <article>
+          <span>{nr}</span>
+          <strong>{title}</strong>
+          <p>{text}</p>
+          <small>{time}</small>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

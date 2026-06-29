@@ -1,0 +1,38 @@
+---
+const nav = [
+  { href: '#oferta', label: 'Oferta' },
+  { href: '#pakiety', label: 'Pakiety' },
+  { href: '#poradnik', label: 'Poradnik' },
+  { href: '#faq', label: 'FAQ' },
+];
+---
+
+<header class="site-header">
+  <div class="header-shell">
+    <a class="brand" href="/" aria-label="SmartWeb AI — strona główna">
+      <img src="/images/logo/smartweb-ai-logo-dark.webp" alt="SmartWeb AI" width="300" height="110" />
+    </a>
+
+    <nav class="desktop-nav" aria-label="Główne menu">
+      {nav.map((item) => (
+        <a href={item.href}>{item.label}</a>
+      ))}
+    </nav>
+
+    <a class="header-cta" href="/bezplatna-analiza/">Bezpłatna analiza</a>
+
+    <details class="mobile-menu">
+      <summary aria-label="Otwórz menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </summary>
+      <div class="mobile-menu-panel">
+        {nav.map((item) => (
+          <a href={item.href}>{item.label}</a>
+        ))}
+        <a class="mobile-cta" href="/bezplatna-analiza/">Bezpłatna analiza</a>
+      </div>
+    </details>
+  </div>
+</header>

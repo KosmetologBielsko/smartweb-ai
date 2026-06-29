@@ -1,0 +1,56 @@
+---
+const scoreItems = [
+  { label: 'Szybkość', value: '96/100', width: '96%', tone: 'cyan' },
+  { label: 'Mobile', value: 'gotowe', width: '100%', tone: 'cyan' },
+  { label: 'SEO', value: 'przygotowane', width: '88%', tone: 'green' },
+  { label: 'Content', value: 'rozwijany', width: '76%', tone: 'pink' },
+  { label: 'AI-ready', value: 'tak', width: '82%', tone: 'violet' },
+  { label: 'Formularz leadowy', value: 'aktywny', width: '92%', tone: 'green' },
+];
+---
+
+<section class="score-section section-pad dark-section">
+  <div class="container score-grid">
+    <div class="section-heading dark">
+      <p class="eyebrow">SmartWeb Score</p>
+      <h2>Strona jako system, nie tylko ekran.</h2>
+      <p>
+        Dobra strona to nie tylko wygląd. Liczy się szybkość, wersja mobilna, czytelna oferta,
+        content, SEO, formularz kontaktowy i gotowość na nowe sposoby wyszukiwania.
+      </p>
+      <p class="note">
+        SmartWeb Score jest wizualizacją obszarów, które analizujemy i projektujemy. Nie jest gwarancją konkretnego wyniku.
+      </p>
+    </div>
+
+    <div class="score-dashboard">
+      <div class="score-orb"></div>
+      <div class="score-head">
+        <div>
+          <span>SmartWeb Score</span>
+          <strong>96</strong>
+        </div>
+        <small>/100</small>
+      </div>
+
+      <div class="score-list">
+        {scoreItems.map((item) => (
+          <div class={`score-row ${item.tone}`}>
+            <div class="score-meta">
+              <span>{item.label}</span>
+              <strong>{item.value}</strong>
+            </div>
+            <div class="score-track">
+              <span style={`--w:${item.width}`}></span>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <div class="score-bottom">
+        <span class="pulse-dot"></span>
+        <span>Analiza gotowa do rozbudowy: WWW · CONTENT · SEO · AI</span>
+      </div>
+    </div>
+  </div>
+</section>

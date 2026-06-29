@@ -1,0 +1,24 @@
+---
+const normal = ['kilka informacji', 'mało treści', 'kontakt ukryty', 'brak struktury SEO', 'brak przygotowania pod AI'];
+const smart = ['szybka strona', 'czytelna oferta', 'content i FAQ', 'SEO i Google', 'AI-ready', 'formularz leadowy'];
+---
+
+<section class="compare section-pad">
+  <div class="container compare-grid">
+    <article class="compare-card muted">
+      <p class="eyebrow">Standard</p>
+      <h2>Zwykła strona</h2>
+      <ul>
+        {normal.map((item) => <li>{item}</li>)}
+      </ul>
+    </article>
+
+    <article class="compare-card smart">
+      <p class="eyebrow">SmartWeb AI</p>
+      <h2>Nowoczesny profil online</h2>
+      <ul>
+        {smart.map((item) => <li>{item}</li>)}
+      </ul>
+    </article>
+  </div>
+</section>

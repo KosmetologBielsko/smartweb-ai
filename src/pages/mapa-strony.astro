@@ -1,0 +1,29 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+const links = [
+  ['Strona główna', '/'],
+  ['Bezpłatna analiza', '/bezplatna-analiza/'],
+  ['Cennik', '/cennik/'],
+  ['Poradnik', '/poradnik/'],
+  ['Polityka prywatności i RODO', '/polityka-prywatnosci/'],
+  ['Polityka cookies', '/polityka-cookies/'],
+  ['Zasady korzystania', '/zasady-korzystania/'],
+];
+---
+
+<Layout title="Mapa strony — SmartWeb AI" canonicalPath="/mapa-strony/">
+  <Header />
+  <main class="subpage">
+    <section class="container section-pad">
+      <p class="eyebrow">Dokumenty</p>
+      <h1>Mapa strony</h1>
+      <div class="sitemap-list">
+        {links.map(([label, href]) => <a href={href}>{label}</a>)}
+      </div>
+    </section>
+  </main>
+  <Footer />
+</Layout>

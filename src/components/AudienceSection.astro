@@ -1,0 +1,29 @@
+---
+const audiences = [
+  ['Beauty i gabinety', 'Kosmetologia, makijaż permanentny, salony urody, SPA, masaż i gabinety, w których liczy się zaufanie od pierwszego wejścia.'],
+  ['Usługi lokalne', 'Firmy działające w konkretnym mieście lub regionie, które chcą być łatwiejsze do znalezienia w Google i na telefonie.'],
+  ['Eksperci i specjaliści', 'Konsultanci, trenerzy, szkoleniowcy, doradcy i osoby, które sprzedają wiedzę, doświadczenie lub usługę.'],
+  ['Małe firmy', 'Dla firm, które chcą mieć stronę nowoczesną, szybką i gotową do rozbudowy o content, SEO, formularze i AI.'],
+];
+---
+
+<section class="audience section-pad">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">Dla kogo?</p>
+      <h2>Strony dla firm, które chcą wyglądać profesjonalnie i działać szybciej.</h2>
+      <p>
+        Najlepiej sprawdzamy się tam, gdzie liczy się pierwsze wrażenie, zaufanie, czytelna oferta i szybka droga do kontaktu.
+      </p>
+    </div>
+
+    <div class="audience-grid">
+      {audiences.map(([title, text]) => (
+        <article>
+          <h3>{title}</h3>
+          <p>{text}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

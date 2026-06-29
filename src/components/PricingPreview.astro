@@ -1,0 +1,58 @@
+---
+const packages = [
+  {
+    name: 'SMART',
+    price: 'od 3 500 zł netto',
+    text: 'Dla firm, które potrzebują szybkiej, nowoczesnej i responsywnej strony na start.',
+    items: ['do 4 podstron', 'mobile / tablet / desktop', 'podstawowe treści', 'kontakt i CTA'],
+    tone: 'cyan',
+  },
+  {
+    name: 'SMART WEB',
+    price: 'od 6 900 zł netto',
+    text: 'Dla firm, które chcą stronę z contentem, podstronami usług i podstawą pod Google.',
+    items: ['do 8–10 podstron', 'poradnik / blog', '3 wpisy na start', 'SEO i Google Search Console'],
+    tone: 'green',
+    badge: 'Najczęściej wybierany',
+  },
+  {
+    name: 'SMART WEB AI',
+    price: 'od 9 900 zł netto',
+    text: 'Dla firm, które chcą połączyć stronę, content, SEO i rozwiązania AI w jeden profil online.',
+    items: ['do 15 podstron', '6 wpisów na start', 'FAQ i baza wiedzy', 'asystent AI / AI-ready'],
+    tone: 'violet',
+  },
+];
+---
+
+<section class="pricing section-pad" id="pakiety">
+  <div class="container">
+    <div class="section-heading center">
+      <p class="eyebrow">Pakiety</p>
+      <h2>Pakiety, które rosną razem z firmą.</h2>
+      <p>
+        Na start wybierasz zakres. Później stronę można rozwijać o content, SEO, AI, grafiki i opiekę miesięczną.
+      </p>
+    </div>
+
+    <div class="pricing-grid">
+      {packages.map((pack) => (
+        <article class={`pricing-card ${pack.tone}`}>
+          {pack.badge && <span class="package-badge">{pack.badge}</span>}
+          <div class="watermark">SW</div>
+          <h3>{pack.name}</h3>
+          <strong class="price">{pack.price}</strong>
+          <p>{pack.text}</p>
+          <ul>
+            {pack.items.map((item) => <li>{item}</li>)}
+          </ul>
+          <a class="btn btn-dark" href="/bezplatna-analiza/">Dobierz pakiet</a>
+        </article>
+      ))}
+    </div>
+
+    <div class="pricing-link">
+      <a href="/cennik/">Zobacz pełny cennik usług dodatkowych</a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,88 @@
+---
+const stats = [
+  { label: 'Mobile ready', value: 'active', tone: 'cyan' },
+  { label: 'SEO structure', value: 'ready', tone: 'green' },
+  { label: 'AI-ready', value: 'online', tone: 'violet' },
+];
+---
+
+<section class="hero section-pad" id="top">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">SmartWeb AI · WWW · CONTENT · SEO · AI</p>
+      <h1 class="hero-title metallic-title">
+        Strona internetowa może być tylko wizytówką.
+        <span>Może też pracować dla Twojej firmy.</span>
+      </h1>
+      <p class="hero-lead">
+        Tworzymy szybkie, nowoczesne strony z treścią, SEO i AI — gotowe pod klienta mobilnego,
+        Google i przyszłość wyszukiwania w aplikacjach oraz asystentach AI.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="/bezplatna-analiza/">Bezpłatna analiza</a>
+        <a class="btn btn-ghost" href="#pakiety">Zobacz pakiety</a>
+      </div>
+
+      <div class="pillar-ribbons" aria-label="Główne obszary SmartWeb AI">
+        <span class="ribbon cyan">WWW</span>
+        <span class="ribbon pink">CONTENT</span>
+        <span class="ribbon green">SEO</span>
+        <span class="ribbon violet">AI</span>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-label="Panel SmartWeb AI">
+      <div class="dashboard hero-dashboard">
+        <div class="dash-top">
+          <div>
+            <span class="dash-kicker">SmartWeb panel</span>
+            <strong>Online system</strong>
+          </div>
+          <span class="dash-live">LIVE</span>
+        </div>
+
+        <div class="preview-window">
+          <div class="browser-dots">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="preview-hero-line"></div>
+          <div class="preview-grid">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="preview-glow"></div>
+        </div>
+
+        <div class="dash-statuses">
+          {stats.map((stat) => (
+            <div class={`status-pill ${stat.tone}`}>
+              <span></span>
+              <div>
+                <small>{stat.label}</small>
+                <strong>{stat.value}</strong>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <div class="mini-chart">
+          <div class="chart-header">
+            <span>Lead flow</span>
+            <strong>+42%</strong>
+          </div>
+          <div class="bars" aria-hidden="true">
+            <span style="height: 38%"></span>
+            <span style="height: 58%"></span>
+            <span style="height: 48%"></span>
+            <span style="height: 72%"></span>
+            <span style="height: 86%"></span>
+            <span style="height: 96%"></span>
+          </div>
+        </div>
+
+        <div class="floating-card card-a">96/100 speed</div>
+        <div class="floating-card card-b">AI-ready</div>
+      </div>
+    </div>
+  </div>
+</section>

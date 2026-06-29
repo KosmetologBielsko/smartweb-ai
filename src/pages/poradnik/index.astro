@@ -1,0 +1,36 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+
+const posts = [
+  ['Ile kosztuje strona internetowa dla małej firmy?', 'Różnice między prostą stroną, stroną z contentem, SEO i rozwiązaniami AI.'],
+  ['Ile kosztuje strona internetowa dla salonu beauty?', 'Co powinna zawierać strona gabinetu, salonu lub eksperta beauty.'],
+  ['Strona internetowa czy Instagram — co lepsze dla małej firmy?', 'Dlaczego social media są ważne, ale strona pozostaje własnym miejscem firmy w internecie.'],
+];
+---
+
+<Layout title="Poradnik — SmartWeb AI" description="Poradnik o stronach internetowych, content marketingu, SEO i AI dla małych firm." canonicalPath="/poradnik/">
+  <Header />
+  <main class="subpage">
+    <section class="section-pad">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Poradnik</p>
+          <h1>Strony, content, SEO i AI bez technicznego chaosu.</h1>
+          <p>Tworzymy treści, które pomagają zrozumieć, czym różni się zwykła strona od nowoczesnego profilu online.</p>
+        </div>
+        <div class="post-grid">
+          {posts.map(([title, text]) => (
+            <article>
+              <span>SmartWeb AI</span>
+              <h3>{title}</h3>
+              <p>{text}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</Layout>

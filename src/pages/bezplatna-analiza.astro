@@ -1,0 +1,79 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+const needs = [
+  'Nowa strona internetowa',
+  'Poprawa obecnej strony',
+  'Content / teksty na stronę',
+  'Opisy usług',
+  'Poradnik / blog',
+  'SEO / pozycjonowanie lokalne',
+  'Google Business Profile',
+  'Formularz leadowy',
+  'Asystent AI / FAQ',
+  'Grafiki na stronę',
+  'Grafiki do social media',
+  'Reklamy / Google Ads / Meta Ads',
+  'Nie wiem — chcę bezpłatną analizę',
+];
+---
+
+<Layout title="Bezpłatna analiza — SmartWeb AI" description="Wypełnij krótki formularz i sprawdź, czy Twoja firma potrzebuje nowej strony, contentu, SEO, AI, grafik lub formularza leadowego." canonicalPath="/bezplatna-analiza/">
+  <Header />
+  <main class="subpage">
+    <section class="section-pad">
+      <div class="container form-grid">
+        <div class="section-heading">
+          <p class="eyebrow">Bezpłatna analiza</p>
+          <h1>Sprawdź, czego potrzebuje Twoja firma online.</h1>
+          <p>
+            Wypełnij krótki formularz. Na podstawie odpowiedzi ocenimy, czy lepszym kierunkiem będzie prosta strona,
+            rozbudowany content, SEO lokalne, AI, grafiki, formularz leadowy czy pełny nowoczesny profil online.
+          </p>
+        </div>
+
+        <form class="lead-form" method="post" action="#">
+          <label>Imię i nazwisko <input name="name" required /></label>
+          <label>Nazwa firmy / marki <input name="company" /></label>
+          <label>E-mail <input type="email" name="email" required /></label>
+          <label>Telefon <input name="phone" /></label>
+          <label>Miasto / region działania <input name="city" /></label>
+          <label>Adres obecnej strony, jeśli istnieje <input name="website" /></label>
+
+          <fieldset>
+            <legend>Czego potrzebujesz?</legend>
+            {needs.map((need) => (
+              <label class="check"><input type="checkbox" name="needs" value={need} /> {need}</label>
+            ))}
+          </fieldset>
+
+          <label>
+            Krótki opis celu
+            <textarea name="message" rows="5" placeholder="Np. prowadzę salon kosmetologiczny, mam starą stronę i chcę nową stronę z ofertą, poradnikiem i podpięciem Booksy."></textarea>
+          </label>
+
+          <label>
+            Budżet orientacyjny
+            <select name="budget">
+              <option>Nie wiem — proszę o propozycję</option>
+              <option>do 3 500 zł netto</option>
+              <option>3 500–6 900 zł netto</option>
+              <option>6 900–9 900 zł netto</option>
+              <option>powyżej 9 900 zł netto</option>
+            </select>
+          </label>
+
+          <label class="check consent">
+            <input type="checkbox" required />
+            Wyrażam zgodę na kontakt w sprawie przesłanego zapytania i zapoznałem/am się z polityką prywatności.
+          </label>
+
+          <button class="btn btn-primary" type="submit">Wyślij do bezpłatnej analizy</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</Layout>

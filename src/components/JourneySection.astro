@@ -1,0 +1,24 @@
+---
+const steps = ['Wejście', 'Oferta', 'Zaufanie', 'Decyzja', 'Formularz', 'Lead'];
+---
+
+<section class="journey section-pad">
+  <div class="container">
+    <div class="section-heading center">
+      <p class="eyebrow">Od wejścia do kontaktu</p>
+      <h2>Strona ma prowadzić klienta krok po kroku.</h2>
+      <p>
+        Projektujemy układ tak, aby użytkownik szybko zrozumiał ofertę, znalazł dowody zaufania i wykonał kolejny krok.
+      </p>
+    </div>
+
+    <div class="journey-line">
+      {steps.map((step, index) => (
+        <div class="journey-step" style={`--i:${index}`}>
+          <span>{String(index + 1).padStart(2, '0')}</span>
+          <strong>{step}</strong>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

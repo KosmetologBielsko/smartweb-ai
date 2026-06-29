@@ -1,0 +1,30 @@
+---
+const posts = [
+  ['WWW', 'Ile kosztuje strona internetowa dla małej firmy?', 'Różnice między prostą stroną, stroną z contentem, SEO i rozwiązaniami AI.'],
+  ['CONTENT', 'Ile kosztuje strona internetowa dla salonu beauty?', 'Co powinna zawierać strona gabinetu, salonu lub eksperta beauty.'],
+  ['SEO', 'Strona internetowa czy Instagram — co lepsze dla małej firmy?', 'Dlaczego social media są ważne, ale strona pozostaje własnym miejscem firmy w internecie.'],
+];
+---
+
+<section class="guide section-pad" id="poradnik">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">Poradnik</p>
+      <h2>Prosto o stronach, SEO, content marketingu i AI.</h2>
+      <p>
+        Poradnik pomaga zrozumieć, czym różni się zwykła strona od nowoczesnego profilu online.
+      </p>
+    </div>
+
+    <div class="post-grid">
+      {posts.map(([tag, title, text]) => (
+        <article>
+          <span>{tag}</span>
+          <h3>{title}</h3>
+          <p>{text}</p>
+          <a href="/poradnik/">Czytaj więcej</a>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

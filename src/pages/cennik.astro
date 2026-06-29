@@ -1,0 +1,40 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import PricingPreview from '../components/PricingPreview.astro';
+import Footer from '../components/Footer.astro';
+
+const sections = [
+  ['WWW', ['Dodatkowa prosta podstrona — 350–600 zł netto', 'Rozbudowana podstrona usługi — 700–1 200 zł netto', 'Landing page kampanii — 1 500–3 500 zł netto', 'Formularz leadowy — 500–1 200 zł netto', 'Migracja starej strony — od 900 zł netto']],
+  ['CONTENT', ['Teksty na stronę główną — 600–1 200 zł netto', 'Opis jednej usługi — 250–500 zł netto', 'Sekcja FAQ do podstrony — 250–450 zł netto', 'Wpis poradnikowy SEO — 350–600 zł netto', 'Pakiet 5 grafik — 500–900 zł netto']],
+  ['SEO', ['Analiza fraz lokalnych — 500–1 200 zł netto', 'Google Search Console + sitemap — 300–600 zł netto', 'Podstawowy audyt SEO — 700–1 500 zł netto', 'Dane strukturalne FAQ / LocalBusiness — 500–1 200 zł netto', 'Optymalizacja wizytówki Google — 500–900 zł netto']],
+  ['AI', ['Przygotowanie treści pod AI / FAQ — 700–1 500 zł netto', 'Asystent AI FAQ — od 1 500 zł netto', 'Asystent AI z bazą usług — 2 500–4 500 zł netto', 'Baza pytań i odpowiedzi dla asystenta — 700–1 500 zł netto', 'Automatyzacja prostych odpowiedzi — od 1 500 zł netto']],
+];
+---
+
+<Layout title="Cennik — SmartWeb AI" description="Pakiety SMART, SMART WEB i SMART WEB AI oraz usługi dodatkowe: WWW, content, SEO i AI." canonicalPath="/cennik/">
+  <Header />
+  <main class="subpage">
+    <section class="section-pad">
+      <div class="container section-heading center">
+        <p class="eyebrow">Cennik</p>
+        <h1>Pakiety i usługi dodatkowe.</h1>
+        <p>Ceny są orientacyjne netto. Finalna wycena zależy od zakresu projektu, liczby podstron, treści, zdjęć, migracji i funkcji.</p>
+      </div>
+    </section>
+    <PricingPreview />
+    <section class="section-pad">
+      <div class="container addon-grid">
+        {sections.map(([title, items]) => (
+          <article>
+            <h2>{title}</h2>
+            <ul>
+              {(items as string[]).map((item) => <li>{item}</li>)}
+            </ul>
+          </article>
+        ))}
+      </div>
+    </section>
+  </main>
+  <Footer />
+</Layout>

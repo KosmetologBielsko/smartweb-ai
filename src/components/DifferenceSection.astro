@@ -1,0 +1,64 @@
+---
+const cards = [
+  {
+    title: 'Szybkość',
+    text: 'Strona ma działać lekko i szybko, szczególnie na telefonie. Użytkownik nie powinien czekać, szukać ani zastanawiać się, gdzie kliknąć.',
+    tone: 'cyan',
+  },
+  {
+    title: 'Czytelna oferta',
+    text: 'Klient ma od razu zrozumieć, czym się zajmujesz, dla kogo jest oferta i jaki jest kolejny krok: kontakt, rezerwacja, zapytanie lub analiza.',
+    tone: 'pink',
+  },
+  {
+    title: 'Content, który pracuje',
+    text: 'Tworzymy opisy usług, FAQ, krótkie treści sprzedażowe i poradnik, który pomaga budować zaufanie oraz rozwijać widoczność strony.',
+    tone: 'pink',
+  },
+  {
+    title: 'SEO i Google',
+    text: 'Przygotowujemy strukturę strony, meta dane, mapę strony, frazy lokalne i podstawy pod Google Search Console.',
+    tone: 'green',
+  },
+  {
+    title: 'Gotowość na AI',
+    text: 'Treści i struktura strony są projektowane tak, aby były zrozumiałe dla użytkownika, Google, aplikacji i asystentów AI.',
+    tone: 'violet',
+  },
+  {
+    title: 'Formularz leadowy',
+    text: 'Strona nie kończy się na wyglądzie. Prowadzi klienta do działania — przez formularz, telefon, Booksy, e-mail lub jasne CTA.',
+    tone: 'green',
+  },
+];
+---
+
+<section class="difference section-pad">
+  <div class="container">
+    <div class="section-heading wide">
+      <p class="eyebrow">Nowoczesny profil firmy online</p>
+      <h2>Czym różni się strona SmartWeb AI?</h2>
+      <p>
+        Strona powinna być szybka, czytelna, dobrze opisana i gotowa na sposób, w jaki dzisiaj klienci szukają informacji —
+        na telefonie, w Google, w aplikacjach i przez asystentów AI.
+      </p>
+      <p>
+        Projektujemy stronę indywidualnie, tworzymy content, dostosowujemy treści pod SEO i dodajemy rozwiązania AI —
+        od FAQ i asystenta, po strukturę gotową na nowe wyszukiwanie.
+      </p>
+      <p>
+        Efektem jest nowoczesny profil firmy online: mocne pierwsze wrażenie, jasna oferta, dobre treści i prosta droga do kontaktu.
+      </p>
+    </div>
+
+    <div class="value-scroll">
+      {cards.map((card) => (
+        <article class={`value-card ${card.tone}`}>
+          <span class="value-mark"></span>
+          <h3>{card.title}</h3>
+          <p>{card.text}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
